@@ -1,0 +1,1 @@
+Add genuine certificate scans here only when available. Do not upload invented or unverified credentials.

@@ -1,0 +1,1 @@
+Add genuine project screenshots or demo images here. No personal profile photo is included by design.
